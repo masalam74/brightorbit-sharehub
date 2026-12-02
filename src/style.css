@@ -1781,3 +1781,5 @@ blockquote p {
     scroll-behavior: auto !important;
   }
 }
+.online-session {border-top:1px solid #dfe5d7;padding:20px 0 0;margin-top:20px}
+.online-session h3 {margin:10px 0;font-size:18px}

@@ -584,6 +584,15 @@ export default function App() {
                   <section className="panel">
                     <h2>A little time. A fresh perspective.</h2>
                     <p>{w.description}</p>
+                    {w.online && <section aria-label="Online workshop joining details">
+                      <h3>Live online via {w.online.platform} · 3 days</h3>
+                      <p><strong>{w.date} to {w.online.endDate}</strong><br/>{w.time}–{w.online.dailyEndTime} each day · {w.online.timezone}</p>
+                      <h3>Your three-day learning plan</h3>
+                      {w.online.agenda.map(session=><article key={session.day} className="online-session"><span className="eyebrow">{session.day}</span><h3>{session.topic}</h3><p>{session.details}</p></article>)}
+                      <h3>Before you join</h3><p>{w.online.preparation}</p>
+                      <button className="btn secondary" onClick={()=>{track("Simulated Zoom join");notify("Demo only: no Zoom meeting is connected. A real organizer would supply the joining URL and passcode.");}}>Try joining via Zoom (simulated)</button>
+                      <div className="notice">Zoom example only · No live meeting, meeting ID, passcode, recording, or automatic attendance sync is connected. Registration covers all three days; attendance and certificates are tracked for the whole workshop.</div>
+                    </section>}
                     <h3>What to expect</h3>
                     <ul className="check-list">
                       <li>
@@ -1589,6 +1598,7 @@ export default function App() {
                     "WELLBEING",
                     "EDUCATION",
                     "COMMUNITY",
+                          "RESEARCH & DATA ANALYSIS",
                   ].map((t) => (
                     <option key={t}>{t}</option>
                   ))}

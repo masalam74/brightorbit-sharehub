@@ -76,3 +76,14 @@ it('edits, duplicates without personal data, and deletes a workshop',async()=>{
  await user.click(screen.getByRole('button',{name:'Confirm'}));
  expect(JSON.parse(localStorage.getItem(KEY)!).workshops).toHaveLength(3);
 });
+it('shows the three-day online SEM workshop with a clearly simulated Zoom join',async()=>{
+ const user=userEvent.setup();await user.click(screen.getByRole('button',{name:'My workspace'}));
+ await user.click(screen.getByRole('button',{name:/RESEARCH & DATA ANALYSIS.*SEM with SPSS/}));
+ expect(screen.getByRole('heading',{name:'Live online via Zoom · 3 days'})).toBeTruthy();
+ expect(screen.getByText('Day 1 · December 14')).toBeTruthy();
+ expect(screen.getByText('Day 2 · December 15')).toBeTruthy();
+ expect(screen.getByText('Day 3 · December 16')).toBeTruthy();
+ expect(screen.getByText(/Europe\/Helsinki \(UTC\+2\)/)).toBeTruthy();
+ await user.click(screen.getByRole('button',{name:'Try joining via Zoom (simulated)'}));
+ expect(screen.getByRole('status').textContent).toContain('no Zoom meeting is connected');
+});

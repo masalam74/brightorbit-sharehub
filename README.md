@@ -48,3 +48,7 @@ The initial managed preview relay was unavailable. Follow-up review verified des
 Work is isolated on `feat/sharehub-prototype`. Review its diff against the repository's default branch and open a pull request when ready. Do not merge or publish without the owner's approval.
 
 Before production: add authenticated organizer authorization, a server-side database, validated public registration endpoints, privacy/retention controls, reliable sharing, email delivery, backups, rate limits, and cross-browser/accessibility testing. Revisit the illustrative prices after market feedback.
+
+## Online SEM example
+
+The third original example is now **SEM with SPSS & Amos: 3-Day Online Workshop**, scheduled December 14–16, 2026, 10:00–13:00 Europe/Helsinki (UTC+2) each day. It includes a day-by-day agenda, preparation requirements and an explicitly simulated Zoom joining action. No actual meeting or software license is supplied, and attendance remains workshop-level. Existing browser workspaces can use **Load Demo Data** to add the new example without deleting their saved workshops; the older brand-story example is preserved if already stored. **Restore Original Examples** replaces the workspace with the updated three-example set.
