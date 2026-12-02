@@ -753,7 +753,7 @@ footer {
   font-size: 9px;
   color: #8a9383;
 }
-.mobile-menu {
+.mobile-menu.icon-btn {
   display: none;
 }
 .app-main {
@@ -1449,7 +1449,7 @@ blockquote p {
   .header-cta {
     display: none;
   }
-  .mobile-menu {
+  .mobile-menu.icon-btn {
     display: flex;
     margin-left: auto;
   }

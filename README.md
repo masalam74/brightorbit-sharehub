@@ -43,7 +43,7 @@ Public and organizer views are interface demonstrations, not security boundaries
 
 Automated coverage includes example statistics, capacity/duplicate registration validation, independent example data, persistence, malformed storage recovery, empty-workspace behavior, and a rendered interaction journey from creation through registration, attendance, certificates, resources, feedback, and sharing.
 
-The managed preview relay failed with `timed out waiting for relay readiness`; browser visual QA was unavailable. Desktop/mobile layouts and actual PDF download should be reviewed in a local browser before approval.
+The initial managed preview relay was unavailable. Follow-up review verified desktop landing-page and pricing navigation in shared Chrome and fixed a CSS specificity bug that incorrectly exposed the mobile menu button on desktop. Navigation now exposes its expanded state and controlled region. Automated interaction checks cover the menu toggle and destination closing behavior, pricing/referrals, demo reset/restore/load, tour navigation, local contact drafts, and workshop editing/duplication/deletion. Narrow-screen visual behavior and physical-device/browser coverage remain to be verified; the automated menu test checks state and navigation, not media-query rendering. Actual PDF downloads were confirmed by the owner during manual review.
 
 Work is isolated on `feat/sharehub-prototype`. Review its diff against the repository's default branch and open a pull request when ready. Do not merge or publish without the owner's approval.
 
